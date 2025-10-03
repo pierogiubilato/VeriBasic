@@ -1,0 +1,2 @@
+echo Launching Verilator for BUILDING with timing
+verilator --binary -j 0 -Wno-fatal -Wno-VARHIDDEN --timing --timescale 1ns/1ps --threads 1 --autoflush --quiet --stats -I./src/sim/ -I./src/syn/ ./src/sim/top.sv
